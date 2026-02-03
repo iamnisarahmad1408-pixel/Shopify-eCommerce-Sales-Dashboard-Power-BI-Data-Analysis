@@ -1,0 +1,2 @@
+# Shopify-eCommerce-Sales-Dashboard-Power-BI-Data-Analysis
+Project Overview Built an interactive eCommerce analytics dashboard to help stakeholders monitor sales performance, revenue trends, customer behavior, and platform-wise performance.  Business Problem Raw transactional data from multiple platforms made it difficult to track KPIs, compare platforms, and identify high-performing products and cities.
